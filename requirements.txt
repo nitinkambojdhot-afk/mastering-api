@@ -1,0 +1,4 @@
+matchering
+flask
+flask-cors
+gunicorn
